@@ -1,0 +1,30 @@
+<div class="historial-card">
+
+    <h2>Historial de búsquedas</h2>
+
+    {{#if historial.length}}
+
+        <ul class="historial-lista">
+            {{#each historial}}
+                <li>
+                    <a href="/clima/{{this}}" class="historial-item">
+                        {{this}}
+                        <span>→</span>
+                    </a>
+                </li>
+            {{/each}}
+        </ul>
+
+    {{else}}
+
+        <div class="historial-vacio">
+            <p>No hay búsquedas registradas aún.</p>
+        </div>
+
+    {{/if}}
+
+    <div class="acciones-historial">
+        <a href="/" class="btn-volver">← Volver al inicio</a>
+    </div>
+
+</div>

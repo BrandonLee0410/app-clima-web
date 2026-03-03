@@ -1,0 +1,312 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fondo con gradiente moderno */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    text-align: center;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Contenedor principal centrado */
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* Card principal */
+.inicio-container {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Título */
+.inicio-container h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Formulario */
+.formulario-busqueda {
+    margin-top: 20px;
+}
+
+.campo {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.campo input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.campo input:focus {
+    border-color: #4facfe;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(79, 172, 254, 0.2);
+}
+
+/* Botón principal */
+.btn-primario {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #4facfe, #00c6ff);
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primario:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Ejemplos */
+.ejemplos {
+    margin-top: 30px;
+}
+
+.ejemplos h3 {
+    margin-bottom: 15px;
+    font-size: 1rem;
+    color: #666;
+}
+
+.ejemplos-lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.btn-ejemplo {
+    padding: 8px 15px;
+    border-radius: 20px;
+    background: #f1f1f1;
+    text-decoration: none;
+    color: #333;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.btn-ejemplo:hover {
+    background: #4facfe;
+    color: white;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.1);
+    color: white;
+    font-size: 0.9rem;
+}
+
+/* Animación */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/*Vista de clima*/
+
+.clima-card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+.ciudad {
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.clima-principal img {
+    width: 120px;
+}
+
+.temperatura {
+    font-size: 3rem;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.descripcion {
+    text-transform: capitalize;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.clima-detalles {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.detalle {
+    background: #f5f7fa;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.detalle span {
+    display: block;
+    font-size: 0.8rem;
+    color: #777;
+}
+
+.detalle strong {
+    font-size: 1.1rem;
+}
+
+.acciones {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.btn-secundario {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+    background: #e0e7ff;
+    color: #333;
+    transition: 0.3s ease;
+}
+
+.btn-secundario:hover {
+    background: #4facfe;
+    color: white;
+}
+/* ===== Historial ===== */
+
+.historial-card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 500px;
+    width: 100%;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 0.4s ease-in-out;
+}
+
+.historial-card h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.historial-lista {
+    list-style: none;
+    padding: 0;
+}
+
+.historial-lista li {
+    margin-bottom: 10px;
+}
+
+.historial-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    border-radius: 12px;
+    background: #f5f7fa;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.historial-item:hover {
+    background: #4facfe;
+    color: white;
+    transform: translateX(5px);
+}
+
+.historial-item span {
+    font-weight: bold;
+}
+
+.historial-vacio {
+    text-align: center;
+    padding: 30px;
+    background: #f5f7fa;
+    border-radius: 12px;
+    color: #777;
+}
+
+.acciones-historial {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.btn-volver {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background: #e0e7ff;
+    text-decoration: none;
+    color: #333;
+    transition: 0.3s ease;
+}
+
+.btn-volver:hover {
+    background: #4facfe;
+    color: white;
+}

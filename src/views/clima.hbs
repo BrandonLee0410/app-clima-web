@@ -1,0 +1,40 @@
+<div class="clima-card">
+
+    <h2 class="ciudad">{{nombre}}</h2>
+
+    <div class="clima-principal">
+        <img src="http://openweathermap.org/img/wn/{{icono}}@4x.png" alt="Icono clima">
+        <div class="temperatura">
+            {{temperatura}}°C
+        </div>
+        <p class="descripcion">{{desc}}</p>
+    </div>
+
+    <div class="clima-detalles">
+        <div class="detalle">
+            <span>Sensación</span>
+            <strong>{{sensacion}}°C</strong>
+        </div>
+
+        <div class="detalle">
+            <span>Humedad</span>
+            <strong>{{humedad}}%</strong>
+        </div>
+
+        <div class="detalle">
+            <span>Mínima</span>
+            <strong>{{temp_min}}°C</strong>
+        </div>
+
+        <div class="detalle">
+            <span>Máxima</span>
+            <strong>{{temp_max}}°C</strong>
+        </div>
+    </div>
+
+    <div class="acciones">
+        <a href="/" class="btn-secundario">← Buscar otra ciudad</a>
+        <a href="/historial" class="btn-secundario">Ver historial →</a>
+    </div>
+
+</div>

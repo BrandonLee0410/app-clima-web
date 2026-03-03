@@ -1,0 +1,24 @@
+<div class="inicio-container">
+    <h1>Consulta el clima</h1>
+    
+    <form action="/clima" method="POST" class="formulario-busqueda">
+        <div class="campo">
+            <label for="ciudad">Ciudad</label>
+            <input type="text" id="ciudad" name="ciudad" placeholder="Ej. Puebla, México" required>
+        </div>
+        <div class="campo">
+            <button type="submit" class="btn-primario">Buscar</button>
+        </div>
+    </form>
+
+    <div class="ejemplos">
+        <h3>Ciudades de ejemplo:</h3>
+        <div class="ejemplos-lista">
+            <a href="/clima/Puebla" class="btn-ejemplo">Puebla</a>
+            <a href="/clima/CDMX" class="btn-ejemplo">CDMX</a>
+            <a href="/clima/Veracruz" class="btn-ejemplo">Veracruz</a>
+            <a href="/clima/Tijuana" class="btn-ejemplo">Tijuana</a>
+            <a href="/clima/Tehuacán" class="btn-ejemplo">Tehuacán</a>
+        </div>
+    </div>
+</div>
